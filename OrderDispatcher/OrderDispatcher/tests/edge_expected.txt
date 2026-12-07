@@ -1,0 +1,426 @@
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: abc
+  [INVALID] Please enter a whole number.
+Choose an option [0-11]: 12abc
+  [INVALID] Please enter a whole number.
+Choose an option [0-11]: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...
+  [INVALID] Input too long. Try again.
+Choose an option [0-11]: 99
+  [INVALID] Value must be between 0 and 11.
+Choose an option [0-11]: 2
+
+  [EMPTY] No pending orders to dispatch.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 3
+
+  [EMPTY] No pending orders.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 4
+
+  [EMPTY] No pending orders.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 5
+
+  [EMPTY] No pending orders to modify.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 6
+
+  [EMPTY] No pending orders to cancel.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 7
+
+  [EMPTY] No pending orders.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 8
+
+  [EMPTY] No pending orders.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 11
+
+  [PASS] Min-heap property holds and pos[] index is consistent.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 0/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 1
+
+  Order ID [1-9999]: 0
+  [INVALID] Value must be between 1 and 9999.
+  Order ID [1-9999]: 10000
+  [INVALID] Value must be between 1 and 9999.
+  Order ID [1-9999]: 1001
+  Customer name: 
+  [INVALID] This field cannot be empty.
+  Customer name: Aarav
+  Restaurant: MTR
+  Priority classes: 1 = PRIME, 2 = STANDARD, 3 = ECONOMY
+  Priority class [1-3]: 4
+  [INVALID] Value must be between 1 and 3.
+  Priority class [1-3]: 2
+  Dispatch within (minutes from now) [5-180]: 3
+  [INVALID] Value must be between 5 and 180.
+  Dispatch within (minutes from now) [5-180]: 40
+  [OK] Order #1001 queued. Must be dispatched by t=40.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 1/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 1
+
+  Order ID [1-9999]: 1001
+  [DUPLICATE] Order #1001 is already pending. IDs must be unique.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 1/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 10
+
+  [OK] Sample data: 9 order(s) added, 1 skipped (duplicate ID or dispatcher full).
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 10/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 6
+
+  Order ID to cancel [1-9999]: 9999
+  [NOT FOUND] Order #9999 is not pending.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 10/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 4
+
+  Order ID to search [1-9999]: 4242
+  [NOT FOUND] Order #4242 is not pending.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 10/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 5
+
+  Order ID to modify [1-9999]: 4242
+  [NOT FOUND] Order #4242 is not pending.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 10/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 1
+
+  Order ID [1-9999]: 2001
+  Customer name: VeryLongNameThatExceedsTwentyCharacters
+  [INVALID] Maximum 20 characters.
+  Customer name: Zed
+  Restaurant: Cafe Z
+  Priority classes: 1 = PRIME, 2 = STANDARD, 3 = ECONOMY
+  Priority class [1-3]: 1
+  Dispatch within (minutes from now) [5-180]: 20
+  [OK] Order #2001 queued. Must be dispatched by t=20.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 11/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 1
+
+  Order ID [1-9999]: 2002
+  Customer name: Yash
+  Restaurant: Cafe Y
+  Priority classes: 1 = PRIME, 2 = STANDARD, 3 = ECONOMY
+  Priority class [1-3]: 3
+  Dispatch within (minutes from now) [5-180]: 20
+  [OK] Order #2002 queued. Must be dispatched by t=20.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 12/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 1
+
+  [FULL] Dispatcher is at capacity (12 orders). Dispatch or cancel one first.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 12/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 2
+
+  Dispatching the most urgent order to the next free rider:
+        ID     Customer             Restaurant           Class     Placed  Due   
+  ----- ------ -------------------- -------------------- --------- ------- ------
+        #1008  Ananya               Third Wave           PRIME     t=0     t=20  
+  Status: on time (20 min to spare).
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 11/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 11
+
+  [PASS] Min-heap property holds and pos[] index is consistent.
+
+==========================================================
+  ORDER DISPATCHER  |  clock t=0 min  |  pending 11/12
+==========================================================
+  1. Place a new order               (insert)
+  2. Dispatch next order             (extract-min)
+  3. Peek at next order              (peek)
+  4. Find an order by ID             (search via index table)
+  5. Change class / deadline         (update-key)
+  6. Cancel an order                 (delete arbitrary element)
+  7. Show pending orders             (array + tree view)
+  8. Show full dispatch sequence     (non-destructive heap-sort)
+  9. Advance the clock
+ 10. Load sample orders
+ 11. Verify heap property            (self-check)
+  0. Exit
+Choose an option [0-11]: 0
+
+  Goodbye! 11 order(s) were still pending.
